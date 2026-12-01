@@ -1,0 +1,4 @@
+Put your two photos in this folder:
+  hacker.jpg        (first photo, hacker pose)
+  professional.jpg  (shows after clicking the photo)
+Square-ish photos, around 600x600 px, look best in the round frame.
