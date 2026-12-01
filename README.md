@@ -50,7 +50,7 @@ server/  Express app, MongoDB models, API routes, and seed data
 
 ## Deploy
 
-The repository includes `render.yaml` for the Express API. Create a private Git repository and connect it to Render, then create a Blueprint from that repository. Render asks for `MONGO_URI`, `ADMIN_PASSWORD`, and `CLIENT_URL`; use the Atlas connection string, a new strong admin password, and the Vercel production URL. Render generates `JWT_SECRET` for the service. Keep all secrets in provider settings, never in source files.
+The repository includes `render.yaml` for the Express API on Render's free compute plan. Create a private Git repository and connect it to Render, then create a Blueprint from that repository. Render asks for `MONGO_URI`, `ADMIN_PASSWORD`, and `CLIENT_URL`; use the Atlas connection string, a new strong admin password, and the Vercel production URL. Render generates `JWT_SECRET` for the service. Keep all secrets in provider settings, never in source files. Free web services may sleep when idle and take a little longer to respond after a quiet period.
 
 For Vercel, import the same repository as a separate project and set its root directory to `client`. Vercel detects Vite and uses `npm run build` with `dist` as the output. Add `VITE_API_URL` as the Render service URL (for example, `https://indar-portfolio-api.onrender.com`), then redeploy. Update Render's `CLIENT_URL` to the Vercel production URL and redeploy the API so browser requests are allowed from the live site. The existing `client/vercel.json` handles client-side routes.
 
